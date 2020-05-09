@@ -1,14 +1,17 @@
 Noah Tools Guide: How to Launch Masternode and Become a Validator
 The Noah tools platform offers various opportunities for Noah blockchain usage and money-making. One of the most profitable is Validation. Anyone can run their own Masternode and join the army of Noah Validators who maintain the blockchain and keep it stable. We want to simplify this process, so we have prepared a detailed guide on how to become a Validator on the Noah tools platform.
 
+
 Validation on the Noah tools platform is a highly responsible process that affects the whole system’s stability. It requires technical savvy as well as experience in node launching, administering Linux-based servers, and working in the Linux environment. Running a node is a difficult task for common users without a technical background. But if you have enough knowledge, we welcome you to read our guide.
 Launching your own node in Validator mode
 It’s a simple process that takes only a few steps but it creates prospects for great profit. Let’s complete this exercise together!
+
 
 ## 1. Download NOAH node on to your PC using Docker:
 ```
 docker pull noahblockchain/node
 ```
+
 ## 2. Launch node in NON-Validator mode:
 ```
 docker run -p 26656:26656 -p 26657:26657 -p 26660:26660 -p 8841:8841 -p 3000:3000 -v ~/node:/root/noah/ noahblockchain/node noah node --network-id=noah-mainnet-1 --chain-id=mainnet
@@ -22,6 +25,7 @@ Open the cat link in your browser and view the current status of the validator n
 You then need to wait for the node synchronization with the NOAH Network to finish. You’ll see Is Synced = YES when this process completes. This validator node will be ready to work with the network once this step is finished.
 
 You can see the Public Key of the current node in Validator Info. It will be used to declare this node as a Validator.
+
 
 ## 3. Once you have received the Public Key, switch the node to VALIDATOR mode.
 ```
