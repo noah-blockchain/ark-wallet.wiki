@@ -1,5 +1,5 @@
 Noah Tools Guide: How to Launch Masternode and Become a Validator
-The Noah tools platform offers various opportunities for Noah blockchain usage and money-making. One of the most profitable is Validation. Anyone can run their own Masternode and join the army of Noah Validators who maintain the blockchain and keep it stable. We want to simplify this process, so we have prepared a detailed guide on how to become a Validator on the Noah tools platform.
+The Noah tools platform offers various opportunities for Noah blockchain usage and money-making. One of the most profitable is Validation. Anyone can run their own Masternode and join the army of Noah Validators who maintain the blockchain and keep it stable. We want to simplify this process, so we have prepared a detailed guide on how to become a Validator on the [Noah tools platform](https://tools.noah-blockchain.com/#/).
 
 
 Validation on the Noah tools platform is a highly responsible process that affects the whole system’s stability. It requires technical savvy as well as experience in node launching, administering Linux-based servers, and working in the Linux environment. Running a node is a difficult task for common users without a technical background. But if you have enough knowledge, we welcome you to read our guide.
