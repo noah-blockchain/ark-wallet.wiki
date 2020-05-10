@@ -21,6 +21,8 @@ A working environment will be created for this node after the first launch. A wo
 IMPORTANT! Noah private and public keys for your node will be generated inside your working directory. You need to save them! Don’t lose them, they cannot be restored!
 
 Open the cat link in your browser and view the current status of the validator node, after launching a node.
+![](https://github.com/noah-blockchain/ark-wallet/blob/master/img/NOAH%20Full%20Node%20Status.png)
+
 
 You then need to wait for the node synchronization with the NOAH Network to finish. You’ll see Is Synced = YES when this process completes. This validator node will be ready to work with the network once this step is finished.
 
@@ -36,6 +38,7 @@ Declaring your node as a Validator
 Open NOAH Web Wallet (https://tools.noah-blockchain.com), open an address that you control, or create a new one. SAVE THE SEED PHRASE!
 
 Open the MASTERNODE Tab (https://tools.noah-blockchain.com/#/masternode)
+![](https://github.com/noah-blockchain/ark-wallet/blob/master/img/Declare%20Candidacy.png)
 
 Fill in the fields:
 Your node’s Public Key, which you can get from the Validator Info in the previous step of this guide.
@@ -45,8 +48,10 @@ Press the “Declare candidacy” button.
 
 It’s highly recommended that the Stake of this Validator be in the top 16 of stakes of other Validators. You can see other Validators’ parameters here: https://explorer.mainnet.noah-blockchain.com/validators 
 You will receive Validation rewards in the wallet that was inserted in the “Address or domain” field.
+
 Launching a Validator
 You need to launch a Validator after declaring it. Find the “Set candidate on” sub-menu in the MASTERNODE tab of the NOAH Wallet.
+![](https://github.com/noah-blockchain/ark-wallet/blob/master/img/Set%20candidate%20on.png)
 
 Insert the public key of your Validator in the “Public key or domain” field and click on “Set candidate on”. This Validator will be launched in the NOAH Blockchain Network after this.
 
